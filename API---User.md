@@ -1,6 +1,6 @@
 # User API
 
-**GET** - `/api/get/information`
+**GET** - `/user/get/information`
 ```
 Gets current logged in user information.
 ```
