@@ -1,4 +1,4 @@
-# User API
+# Lesson API
 
 **GET** - `/lesson/get/:lessonId`
 ```
